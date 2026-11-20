@@ -4,6 +4,11 @@ import path from 'path'
 import { buildConfig } from 'payload'
 import { fileURLToPath } from 'url'
 import sharp from 'sharp'
+import { Customers } from './collections/Customers'
+import { Services } from './collections/Services'
+import { Quotes } from './collections/Quotes'
+import { Invoices } from './collections/Invoices'
+import { CompanySettings } from './globals/CompanySettings'
 
 import { Users } from './collections/Users'
 import { Media } from './collections/Media'
@@ -18,7 +23,8 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
-  collections: [Users, Media],
+  collections: [Users, Media, Customers, Services, Quotes, Invoices],
+  globals: [CompanySettings],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {
