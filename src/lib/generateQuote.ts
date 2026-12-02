@@ -25,7 +25,7 @@ export async function generateQuote(input: QuoteInput): Promise<string> {
 
   //Skickar informationen till Gemini
   const response = await ai.models.generateContent({
-    model: 'gemini-3.6-flash',
+    model: 'gemini-3.5-flash-lite',
     contents: `
       Skriv en professionell offert på svenska.
 

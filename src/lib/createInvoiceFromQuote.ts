@@ -74,7 +74,7 @@ export async function createInvoiceFromQuote(payload: Payload, quoteId: number) 
 
   //Låter AI skriva fakturabeskrivningen
   const response = await ai.models.generateContent({
-    model: 'gemini-3.6-flash',
+    model: 'gemini-3.5-flash-lite',
     contents: `
       Skriv en kort och professionell fakturabeskrivning på svenska.
 
